@@ -1,0 +1,668 @@
+# Copyright (C) 2024 Ivan Vison
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Lottery Results 2.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/yourusername/lottery-results\n"
+"POT-Creation-Date: 2024-01-08 00:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+
+#: lottery-results.php
+msgid "Lottery Results"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Lotteries"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "All Results"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Settings"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Are you sure you want to delete this?"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Are you sure you want to delete the selected items?"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Are you sure you want to delete this lottery type? All associated results will also be deleted."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Please enter a valid date in DD/MM/YYYY format"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Copied!"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Please select a lottery type"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Please enter all numbers"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Lottery type created successfully."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Error creating lottery type. Please check your inputs."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Invalid lottery type."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Lottery type updated successfully."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Error updating lottery type. Please check your inputs."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Security check failed."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Lottery type deleted successfully."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Error deleting lottery type."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Result added successfully."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Error adding result. Please check your inputs."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Invalid result."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Result updated successfully."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Error updating result. Please check your inputs."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Result deleted successfully."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Error deleting result."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "No results selected."
+msgstr ""
+
+#. translators: %d: number of deleted results
+#: includes/class-admin.php
+msgid "%d result(s) deleted successfully."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Error deleting results."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Settings saved successfully."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "API Key regenerated successfully. Please update your external applications with the new key."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "You do not have permission to export data."
+msgstr ""
+
+#: includes/class-admin.php
+msgid "ID"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Lottery"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Date"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Numbers"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Created At"
+msgstr ""
+
+#: includes/class-admin.php
+msgid "Updated At"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Lottery Types"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "No lottery types created yet. Create your first lottery type using the form."
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Name"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Slug"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Balls"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Shortcodes"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Actions"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Click to copy"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Edit"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Delete"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Edit Lottery Type"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Add New Lottery Type"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Cancel"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Basic Information"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Auto-generated from name"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Used in shortcodes and URLs. Leave empty to auto-generate."
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Number of Balls"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Display Settings"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Display Title"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Title shown above the results. Leave empty to use lottery name."
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Show title"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Show date"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Date Format"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Ball Appearance"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Size"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Small (50px)"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Medium (60px)"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Large (70px)"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Ball Color"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Text Color"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Empty Ball Color"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Empty Text Color"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Border Radius"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Use 50% for circles, or values like 10px for rounded squares."
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Border Width (px)"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Border Color"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Spacing (px)"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Enable shadow"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Enable animation"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Table Appearance"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Header Background"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Header Text"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Row Hover"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Numbers Font"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Inherit (Theme Font)"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Numbers Color"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Preview"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Update Lottery Type"
+msgstr ""
+
+#: admin/views/lotteries.php
+msgid "Create Lottery Type"
+msgstr ""
+
+#: admin/views/results.php
+msgid "No lottery types found. Please %s first."
+msgstr ""
+
+#: admin/views/results.php
+msgid "create a lottery type"
+msgstr ""
+
+#: admin/views/results.php
+msgid "Results"
+msgstr ""
+
+#: admin/views/results.php
+msgid "Export CSV"
+msgstr ""
+
+#: admin/views/results.php
+msgid "Lottery Type"
+msgstr ""
+
+#: admin/views/results.php
+msgid "All Types"
+msgstr ""
+
+#: admin/views/results.php
+msgid "Filter"
+msgstr ""
+
+#: admin/views/results.php
+msgid "Clear"
+msgstr ""
+
+#: admin/views/results.php
+msgid "Delete Selected"
+msgstr ""
+
+#: admin/views/results.php
+msgid "Are you sure you want to delete the selected results?"
+msgstr ""
+
+#. translators: %s: number of items
+#: admin/views/results.php
+msgid "%s item"
+msgid_plural "%s items"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/results.php
+msgid "No results found."
+msgstr ""
+
+#: admin/views/results.php
+msgid "Edit Result"
+msgstr ""
+
+#: admin/views/results.php
+msgid "Add New Result"
+msgstr ""
+
+#: admin/views/results.php
+msgid "Select Lottery Type"
+msgstr ""
+
+#: admin/views/results.php
+msgid "balls"
+msgstr ""
+
+#: admin/views/results.php
+msgid "Number of inputs will adjust based on selected lottery type."
+msgstr ""
+
+#: admin/views/results.php
+msgid "Update Result"
+msgstr ""
+
+#: admin/views/results.php
+msgid "Add Result"
+msgstr ""
+
+#: admin/views/settings.php
+msgid "General Settings"
+msgstr ""
+
+#: admin/views/settings.php
+msgid "Results per page"
+msgstr ""
+
+#: admin/views/settings.php
+msgid "Number of results to show per page in frontend tables."
+msgstr ""
+
+#: admin/views/settings.php
+msgid "Default sort order"
+msgstr ""
+
+#: admin/views/settings.php
+msgid "Newest First"
+msgstr ""
+
+#: admin/views/settings.php
+msgid "Oldest First"
+msgstr ""
+
+#: admin/views/settings.php
+msgid "Enable search functionality in results tables"
+msgstr ""
+
+#: admin/views/settings.php
+msgid "Date format"
+msgstr ""
+
+#: admin/views/settings.php
+msgid "Default date format for displaying results. Can be overridden per lottery type."
+msgstr ""
+
+#: admin/views/settings.php
+msgid "Save Settings"
+msgstr ""
+
+#: admin/views/settings.php
+msgid "API Configuration"
+msgstr ""
+
+#: admin/views/settings.php
+msgid "Use the API to programmatically add or retrieve lottery results from external applications."
+msgstr ""
+
+#: admin/views/settings.php
+msgid "API Key"
+msgstr ""
+
+#: admin/views/settings.php
+msgid "Copy"
+msgstr ""
+
+#: admin/views/settings.php
+msgid "Use this key in the X-API-Key header when making authenticated requests."
+msgstr ""
+
+#: admin/views/settings.php
+msgid "Regenerate API Key"
+msgstr ""
+
+#: admin/views/settings.php
+msgid "Are you sure? External applications will need the new key."
+msgstr ""
+
+#: admin/views/settings.php
+msgid "API Endpoints"
+msgstr ""
+
+#: admin/views/settings.php
+msgid "List all lottery types"
+msgstr ""
+
+#: admin/views/settings.php
+msgid "Get results (with optional filters)"
+msgstr ""
+
+#: admin/views/settings.php
+msgid "Add new result (requires API key)"
+msgstr ""
+
+#: admin/views/settings.php
+msgid "Example: Add Result"
+msgstr ""
+
+#: admin/views/settings.php
+msgid "Example: Get Results"
+msgstr ""
+
+#: admin/views/settings.php
+msgid "Shortcode Reference"
+msgstr ""
+
+#: admin/views/settings.php
+msgid "Display Latest Results (Balls)"
+msgstr ""
+
+#: admin/views/settings.php
+msgid "Displays the latest results for a specific lottery type with customizable ball display."
+msgstr ""
+
+#: admin/views/settings.php
+msgid "Lottery slug (required)"
+msgstr ""
+
+#: admin/views/settings.php
+msgid "Lottery ID (alternative to slug)"
+msgstr ""
+
+#: admin/views/settings.php
+msgid "light or dark (default: light)"
+msgstr ""
+
+#: admin/views/settings.php
+msgid "Results Table"
+msgstr ""
+
+#: admin/views/settings.php
+msgid "Displays a paginated table of results for a specific lottery type."
+msgstr ""
+
+#: admin/views/settings.php
+msgid "Results per page (default: from settings)"
+msgstr ""
+
+#: admin/views/settings.php
+msgid "true or false (default: from settings)"
+msgstr ""
+
+#: admin/views/settings.php
+msgid "All Results Table"
+msgstr ""
+
+#: admin/views/settings.php
+msgid "Displays a combined table with results from all lottery types, with a dropdown filter."
+msgstr ""
+
+#: admin/views/settings.php
+msgid "true or false (default: true)"
+msgstr ""
+
+#: admin/views/settings.php
+msgid "Pre-select a lottery slug"
+msgstr ""
+
+#: includes/class-shortcodes.php
+msgid "Lottery type not found. Please check your shortcode attributes."
+msgstr ""
+
+#. translators: %s: date
+#: includes/class-shortcodes.php
+msgid "Date: %s"
+msgstr ""
+
+#: includes/class-shortcodes.php
+msgid "Search by numbers (e.g., 12-34-56)"
+msgstr ""
+
+#: includes/class-shortcodes.php
+msgid "dd-mm-yyyy"
+msgstr ""
+
+#: includes/class-shortcodes.php
+msgid "Search"
+msgstr ""
+
+#: includes/class-shortcodes.php
+msgid "Winning Numbers"
+msgstr ""
+
+#: includes/class-shortcodes.php
+msgid "All Lotteries"
+msgstr ""
+
+#: includes/class-api.php
+msgid "API Key is required. Please provide X-API-Key header."
+msgstr ""
+
+#: includes/class-api.php
+msgid "API Key is not configured on the server."
+msgstr ""
+
+#: includes/class-api.php
+msgid "Invalid API Key."
+msgstr ""
+
+#: includes/class-api.php
+msgid "Too many requests. Please try again later."
+msgstr ""
+
+#: includes/class-api.php
+msgid "Date must be a string."
+msgstr ""
+
+#: includes/class-api.php
+msgid "Date must be in YYYY-MM-DD format."
+msgstr ""
+
+#: includes/class-api.php
+msgid "Invalid date value."
+msgstr ""
+
+#: includes/class-api.php
+msgid "Lottery type not found. Provide lottery_slug or lottery_id."
+msgstr ""
+
+#. translators: %d: expected number of balls
+#: includes/class-api.php
+msgid "Invalid number count. Expected %d numbers."
+msgstr ""
+
+#: includes/class-api.php
+msgid "Numbers must be between 0 and 99."
+msgstr ""
+
+#: includes/class-api.php
+msgid "Failed to update result."
+msgstr ""
+
+#: includes/class-api.php
+msgid "Failed to create result."
+msgstr ""
+
